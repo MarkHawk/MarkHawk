@@ -12,7 +12,11 @@ I build tools to reproduce problems, automate the repetitive parts of support, a
 
 **Start here:** [Walkthrough: from ticket to fix, with every tool](https://github.com/MarkHawk/identity-lab/blob/main/docs/walkthrough.md#start-here-chapters-1-and-2), a support ticket followed from the first message to the fix in about 10 minutes, then seven more chapters through the lab and the tools below.
 
-- [identity-lab](https://github.com/MarkHawk/identity-lab): a Docker identity lab that reproduces SAML, OIDC, LDAP, RADIUS and MFA failures on demand, each with a support runbook and automated tests, and runs in GitHub Codespaces with no local setup
+- [On Call](https://markhawk.github.io/on-call/) ([repo](https://github.com/MarkHawk/on-call)): a browser game that turns my identity-lab into help desk shifts: 56 tickets across 28 real login faults, with evidence captured from the running lab. Investigate with logs and browser traces, choose a safe fix or escalate, and explain the root cause
+
+  [![Play On Call](https://img.shields.io/badge/▶_Play_On_Call-no_setup-2ea44f?style=for-the-badge)](https://markhawk.github.io/on-call/)
+
+- [identity-lab](https://github.com/MarkHawk/identity-lab): a Docker identity lab that reproduces SAML, OIDC, LDAP, RADIUS and MFA failures on demand, each with a support runbook and automated tests, and runs in GitHub Codespaces with no local setup; it is the lab behind [On Call](https://markhawk.github.io/on-call/)
 - [triage-assistant](https://github.com/MarkHawk/triage-assistant): reads a support ticket, finds the matching identity-lab runbook, and either names the likely cause with evidence checked against the ticket and logs or asks the questions that would confirm it, then drafts the customer reply. Runs on a local 14B model through Ollama, with every safety and wording rule enforced in code
 - [token-inspector](https://github.com/MarkHawk/token-inspector): an offline SAML and OIDC troubleshooting tool that explains in plain English what is wrong with a token or response, gives the likely cause and the next step, and is tested on real captures from identity-lab
 - [auth-capture-explainer](https://github.com/MarkHawk/auth-capture-explainer): explains RADIUS and LDAP login failures from a packet capture, including MFA challenges, offline, with a likely cause, the evidence and a first step
