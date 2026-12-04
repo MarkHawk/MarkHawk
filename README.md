@@ -23,7 +23,9 @@ I build tools to reproduce problems, automate the repetitive parts of support, a
 - [rate-limit-probe](https://github.com/MarkHawk/rate-limit-probe): diagnoses "429 Too Many Requests" tickets: finds the real limit, checks Retry-After and rate-limit headers, and says whether the fix belongs to the client or the API
 - [identity-support-splunk](https://github.com/MarkHawk/identity-support-splunk): a Splunk app that answers "when did it start, who is affected, and what is the likely cause?" for identity failures, with runbook links, tested on real identity-lab data
 - [psirt-watch](https://github.com/MarkHawk/psirt-watch): a dashboard that tracks Cisco security advisories through the public openVuln API
-- [hemisphere](https://github.com/MarkHawk/hemisphere): drives a Gakken WorldEye spherical display from a Raspberry Pi 3, with a calibrated lens model and a framework for new visuals
+- [hemisphere](https://github.com/MarkHawk/hemisphere): drives a Gakken WorldEye spherical display from a Raspberry Pi 3, with a calibrated lens model and a framework for new visuals. [▶ Watch the demo](https://youtu.be/typ2D58KuD4)
+
+  <a href="https://youtu.be/typ2D58KuD4"><img src="https://raw.githubusercontent.com/MarkHawk/hemisphere/main/docs/screenshots/deathstar.gif" width="400" alt="Hemisphere demo: the Death Star forming on a Gakken WorldEye spherical display"></a>
 
 - ### Reverse engineering
 
