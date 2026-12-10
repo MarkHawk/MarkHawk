@@ -24,14 +24,13 @@ I build tools to reproduce problems, automate the repetitive parts of support, a
 - [identity-support-splunk](https://github.com/MarkHawk/identity-support-splunk): a Splunk app that answers "when did it start, who is affected, and what is the likely cause?" for identity failures, with runbook links, tested on real identity-lab data
 - [psirt-watch](https://github.com/MarkHawk/psirt-watch): a dashboard that tracks Cisco security advisories through the public openVuln API
 
-- [battlezone-score-bug](https://github.com/MarkHawk/battlezone-score-bug): an investigation of the 45-year-old million-point score bug in Atari's *Battlezone* (1980), which Atari never managed to reproduce. Every write to the score traced in MAME over hundreds of emulated hours, the folklore ruled out, and two candidate causes reproduced in emulation; the leading one is a race between the game-start interrupt and the attract-mode code that depends on how the POKEY chip behaves after a reset. Real-hardware confirmation is still open
+- [battlezone-score-bug](https://github.com/MarkHawk/battlezone-score-bug): an investigation of the 45-year-old million-point score bug in Atari's *Battlezone* (1980), which Atari never managed to reproduce. Every write to the score traced in MAME over hundreds of emulated hours, the folklore ruled out, and two candidate causes reproduced in emulation; the leading one is a race between the game-start interrupt and the attract-mode code that depends on how the POKEY chip (Atari's sound and input chip, which also supplies the game's random numbers) behaves after a reset. Real-hardware confirmation is still open
 
   <a href="https://github.com/MarkHawk/battlezone-score-bug"><img src="https://raw.githubusercontent.com/MarkHawk/battlezone-score-bug/main/media/start-race-d3-full-game.gif" width="400" alt="Battlezone in MAME with a modelled POKEY chip: Start is pressed and the new game begins at 9,600,000, ending as ZIG on the high-score table"></a>
 
-- [pokey-reset-test](https://github.com/MarkHawk/pokey-reset-test): an Atari 8-bit program in 6502 assembly that measures what a real POKEY chip does straight after a reset, the open question in the Battlezone investigation. A 16-second scan gives a verdict, a result code people can type, and a chiptune *1812 Overture* if the chip matches. Tested in MAME; results from real machines wanted
+- [pokey-reset-test](https://github.com/MarkHawk/pokey-reset-test): an Atari 8-bit program in 6502 assembly that measures what a real POKEY chip (the same sound and input chip, also used in Atari's 400/800/XL/XE home computers) does straight after a reset, the open question in the Battlezone investigation. A 16-second scan gives a verdict, a result code people can type, and a chiptune *1812 Overture* if the chip matches. Tested in MAME; results from real machines wanted
 
   <a href="https://github.com/MarkHawk/pokey-reset-test"><img src="https://raw.githubusercontent.com/MarkHawk/pokey-reset-test/main/media/title.png" width="400" alt="POKEY reset test title screen: The Battlezone Bug Hunt, in green vector style"></a>
-
 
 - [hemisphere](https://github.com/MarkHawk/hemisphere): drives a Gakken WorldEye spherical display from a Raspberry Pi 3, with a calibrated lens model and a framework for new visuals. [▶ Watch the demo](https://youtu.be/typ2D58KuD4)
 
